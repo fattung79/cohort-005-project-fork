@@ -4,7 +4,7 @@ import { UserRole, comments, users } from "~/db/schema";
 import { renderComment } from "~/lib/comment-markdown.server";
 import { markdown, type Markdown } from "~/lib/text";
 import type { RenderedComment } from "~/components/comment-thread";
-import { getCourseForLesson } from "./course.server";
+import { getCourseForLesson } from "./lesson-course.server";
 
 export type CommentAuthor = {
   id: number;

@@ -10,25 +10,31 @@ import {
   type DenialReason,
 } from "~/modules/permissions/course-permissions.server";
 import {
-  calculateWatchProgress,
-  computeResult,
   flattenCourseLessons,
-  getBestAttempt,
-  getCommentById,
   getCourseWithDetails,
-  getLastWatchPosition,
   getLessonById,
+  getModuleById,
+  getUserById,
+} from "~/lib/lesson-course.server";
+import {
+  calculateWatchProgress,
+  getLastWatchPosition,
   getLessonProgress,
   getLessonProgressForCourse,
-  getLessonThread,
-  getModuleById,
-  getQuizByLessonId,
-  getQuizWithQuestions,
-  getUserById,
   markLessonComplete,
   markLessonInProgress,
+} from "~/lib/lesson-progress.server";
+import {
+  getCommentById,
+  getLessonThread,
   renderThread,
-} from "~/modules/lesson-viewer/index.server";
+} from "~/lib/lesson-thread.server";
+import {
+  computeResult,
+  getBestAttempt,
+  getQuizByLessonId,
+  getQuizWithQuestions,
+} from "~/lib/lesson-quiz.server";
 import {
   createComment,
   deleteComment,
